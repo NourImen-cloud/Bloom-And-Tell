@@ -1,0 +1,345 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage: #8fa181;
+  --color-sage-deep: #5d6f52;
+  --color-sage-soft: #cfd8c6;
+  --color-sage-mist: #e3e8dc;
+  --color-cream: #f8f3e8;
+  --color-ivory: #fcf9f2;
+  --color-parchment: #efe5d2;
+  --color-dusty-pink: #d89ca2;
+  --color-dusty-pink-deep: #a9636c;
+  --color-dusty-pink-soft: #edd4d6;
+  --color-powder-blue: #9cb6c4;
+  --color-powder-blue-deep: #547182;
+  --color-powder-blue-soft: #d2e0e8;
+  --color-warm-brown: #5c4636;
+  --color-umber: #82654d;
+  --color-sepia: #9d8773;
+  --color-kraft: #caa982;
+  --color-wax-gold: #c6a05e;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-hand: "Patrick Hand", "Comic Sans MS", cursive;
+  --font-script: "Caveat", cursive;
+  --font-sans: "Nunito", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color: #5c4636;
+    background-color: #f8f3e8;
+    font-family: "Nunito", system-ui, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    margin: 0;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+}
+
+/* ===== Signature Sage Gingham Plaid ===== */
+.bg-sage-plaid {
+  background-color: #e4e8dd;
+  background-image: url('/textures/sage-gingham.jpg');
+  background-repeat: repeat;
+  background-size: 620px 620px;
+}
+
+/* Subtle small gingham for tape strips, borders, bookmarks */
+.bg-sage-plaid-mini {
+  background-color: #dfe4d6;
+  background-image: url('/textures/sage-gingham.jpg');
+  background-repeat: repeat;
+  background-size: 280px 280px;
+}
+
+/* Soft dusty pink gingham accent for optional stationery card */
+.bg-pink-plaid-mini {
+  background-color: #f5e5e6;
+  background-image:
+    linear-gradient(90deg, rgba(216, 156, 162, 0.32) 50%, transparent 50%),
+    linear-gradient(rgba(216, 156, 162, 0.32) 50%, transparent 50%);
+  background-size: 28px 28px;
+}
+
+/* Soft powder blue gingham accent for postcard stationery */
+.bg-blue-plaid-mini {
+  background-color: #e7eff3;
+  background-image:
+    linear-gradient(90deg, rgba(156, 182, 196, 0.34) 50%, transparent 50%),
+    linear-gradient(rgba(156, 182, 196, 0.34) 50%, transparent 50%);
+  background-size: 28px 28px;
+}
+
+/* ===== Handmade Vintage Cream Paper Grain ===== */
+.bg-cream-paper {
+  background-color: #fbf7ef;
+  background-image:
+    radial-gradient(rgba(130, 101, 77, 0.045) 0.75px, transparent 0.75px),
+    radial-gradient(rgba(143, 161, 129, 0.04) 0.75px, transparent 0.75px),
+    linear-gradient(180deg, rgba(255, 252, 245, 0.92), rgba(245, 236, 220, 0.92));
+  background-size: 18px 18px, 27px 27px, 100% 100%;
+  background-position: 0 0, 9px 11px, 0 0;
+}
+
+.bg-parchment-journal {
+  background-color: #f5ecdc;
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 31px,
+      rgba(157, 135, 115, 0.16) 32px
+    ),
+    radial-gradient(ellipse at top left, rgba(255, 252, 246, 0.72), transparent 60%),
+    radial-gradient(ellipse at bottom right, rgba(202, 169, 130, 0.16), transparent 60%);
+}
+
+.bg-stationery-lined {
+  background-color: #fcf8f0;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 33px,
+    rgba(156, 182, 196, 0.25) 34px
+  );
+}
+
+/* Paper shadow (soft, tactile, non-glass) */
+.paper-shadow {
+  box-shadow:
+    0 2px 6px rgba(92, 70, 54, 0.08),
+    0 12px 28px rgba(92, 70, 54, 0.11);
+}
+
+.paper-shadow-sm {
+  box-shadow:
+    0 1px 3px rgba(92, 70, 54, 0.08),
+    0 6px 14px rgba(92, 70, 54, 0.08);
+}
+
+.paper-shadow-lg {
+  box-shadow:
+    0 4px 12px rgba(92, 70, 54, 0.1),
+    0 22px 48px rgba(92, 70, 54, 0.16);
+}
+
+/* Washi tape decorative strip */
+.washi-tape {
+  position: relative;
+  opacity: 0.9;
+  box-shadow: 0 1px 3px rgba(92, 70, 54, 0.14);
+  clip-path: polygon(
+    0% 6%, 2% 0%, 98% 2%, 100% 8%,
+    98% 92%, 100% 98%, 2% 96%, 0% 90%
+  );
+}
+
+.washi-tape-sage {
+  background-color: rgba(183, 199, 171, 0.82);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.25),
+    rgba(255, 255, 255, 0.25) 4px,
+    transparent 4px,
+    transparent 9px
+  );
+}
+
+.washi-tape-pink {
+  background-color: rgba(232, 187, 191, 0.82);
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.28),
+    rgba(255, 255, 255, 0.28) 5px,
+    transparent 5px,
+    transparent 10px
+  );
+}
+
+.washi-tape-blue {
+  background-color: rgba(184, 206, 218, 0.82);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.28),
+    rgba(255, 255, 255, 0.28) 4px,
+    transparent 4px,
+    transparent 9px
+  );
+}
+
+/* Subtle scalloped edge frame */
+.scallop-border {
+  background-image: radial-gradient(circle at 12px 0, transparent 7px, #fbf7ef 7.5px);
+  background-size: 24px 12px;
+}
+
+/* Deckled paper subtle inner outline */
+.deckled-edge {
+  border: 1px solid rgba(130, 101, 77, 0.22);
+  border-radius: 3px 8px 4px 7px / 7px 3px 8px 4px;
+}
+
+.hand-border {
+  border: 1.5px solid rgba(92, 70, 54, 0.28);
+  border-radius: 18px 8px 20px 10px / 10px 18px 8px 16px;
+}
+
+/* Wax seal stamp styling */
+.wax-seal {
+  position: relative;
+  border-radius: 52% 48% 50% 50% / 48% 53% 47% 52%;
+  box-shadow:
+    inset 0 2px 4px rgba(255, 255, 255, 0.28),
+    inset 0 -3px 6px rgba(60, 32, 24, 0.35),
+    0 3px 7px rgba(92, 70, 54, 0.28);
+}
+
+.wax-seal::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 248, 236, 0.42);
+  box-shadow: inset 0 1px 2px rgba(60, 32, 24, 0.25);
+  pointer-events: none;
+}
+
+/* Postage stamp border */
+.postage-stamp {
+  border: 2px dashed rgba(92, 70, 54, 0.35);
+  outline: 4px solid #fcf9f2;
+  box-shadow: 0 2px 6px rgba(92, 70, 54, 0.14);
+}
+
+/* ===== Blooming Presentation Animations ===== */
+@keyframes bloomIn {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.18) rotate(var(--bloom-start-rot, -18deg));
+    filter: blur(2px);
+  }
+  58% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(calc(var(--stem-scale, 1) * 1.07)) rotate(var(--stem-rot, 0deg));
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(var(--stem-scale, 1)) rotate(var(--stem-rot, 0deg));
+    filter: blur(0px);
+  }
+}
+
+@keyframes wrapUnfold {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.86);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+}
+
+@keyframes gentleSway {
+  0%, 100% {
+    transform: rotate(-0.8deg);
+  }
+  50% {
+    transform: rotate(0.9deg);
+  }
+}
+
+@keyframes floatPetal {
+  0% {
+    transform: translateY(-10px) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(115vh) translateX(55px) rotate(260deg);
+    opacity: 0;
+  }
+}
+
+@keyframes noteReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(22px) rotate(-1.5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes envelopeBounce {
+  0%, 100% { transform: translateY(0px) rotate(-0.5deg); }
+  50% { transform: translateY(-5px) rotate(0.5deg); }
+}
+
+.animate-wrap-unfold {
+  animation: wrapUnfold 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-gentle-sway {
+  animation: gentleSway 6.5s ease-in-out infinite;
+}
+
+.animate-note-reveal {
+  animation: noteReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-envelope-float {
+  animation: envelopeBounce 3.8s ease-in-out infinite;
+}
+
+/* Custom warm scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3ecde;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5b6a3;
+  border-radius: 99px;
+  border: 2px solid #f3ecde;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9f8c76;
+}
+
+/* Hide scrollbars cleanly where desired */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Studio canvas subtle dotted guide */
+.canvas-mat {
+  background-color: #fcf9f2;
+  background-image:
+    radial-gradient(rgba(130, 101, 77, 0.13) 0.9px, transparent 0.9px);
+  background-size: 24px 24px;
+}
