@@ -136,7 +136,7 @@ export function GiftRecipientPage({ gift, onCreateOwn }: GiftRecipientPageProps)
           </button>
 
           <p className="mt-8 font-hand text-[20px] text-[#45553b] bg-[#fcf9f2]/92 px-5 py-1.5 rounded-full border border-[#bccab1] paper-shadow-sm">
-            Tap the wax seal to open your flowers ✨
+            Tap the wax seal to open your flowers
           </p>
         </div>
       ) : (

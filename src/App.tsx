@@ -8,7 +8,7 @@ import { MessagePage } from './components/MessagePage'
 import { PreviewPage } from './components/PreviewPage'
 import { SharePage } from './components/SharePage'
 import { StudioPage } from './components/StudioPage'
-import { SAMPLE_GIFT_PAYLOAD, STARTER_BOUQUETS } from './data/cards'
+import { STARTER_BOUQUETS } from './data/cards'
 import { FLOWER_MAP } from './data/flowers'
 import type {
   AppPage,
@@ -164,12 +164,6 @@ export function App() {
     navigate('studio')
   }
 
-  const openSampleGift = () => {
-    setActiveGift(SAMPLE_GIFT_PAYLOAD)
-    setPage('gift')
-    window.scrollTo({ top: 0, behavior: 'smooth' })
-  }
-
   const openGiftToken = (token: string) => {
     const decoded = decodeGiftFromHash(token)
     if (decoded) {
@@ -221,7 +215,6 @@ export function App() {
               setLibraryMood(m)
               navigate('library')
             }}
-            onOpenSampleGift={openSampleGift}
             onLoadStarter={loadStarter}
           />
         )}
@@ -290,20 +283,13 @@ export function App() {
 
       {/* Quiet, nostalgic footer */}
       <footer className="bg-[#fcf9f2] border-t border-[#d9ccb8]">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 py-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 py-6 flex items-center justify-center">
           <div className="flex items-center gap-2">
             <Flower2 className="w-4 h-4 text-[#8fa181]" />
             <span className="font-serif text-lg font-semibold text-[#5c4636]">
               Bloom <span className="italic font-normal text-[#a9636c]">&amp;</span> Tell
             </span>
-            <span className="font-hand text-[15px] text-[#8d745d] ml-1">
-              · botanical meanings &amp; digital gifting
-            </span>
           </div>
-
-          <p className="font-hand text-[15px] text-[#8d745d]">
-            hand-arranged in sage, cream, dusty pink &amp; powder blue
-          </p>
         </div>
         <div className="h-2.5 w-full bg-sage-plaid-mini border-t border-[#b9c4b0]/70" />
       </footer>

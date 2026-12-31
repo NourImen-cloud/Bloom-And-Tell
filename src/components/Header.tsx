@@ -1,4 +1,4 @@
-import { Flower2, Heart, Mail, PenTool, Sparkles } from 'lucide-react'
+import { Flower2, Mail } from 'lucide-react'
 import type { AppPage } from '../types'
 
 interface HeaderProps {
@@ -8,12 +8,12 @@ interface HeaderProps {
   basketCount: number
 }
 
-export function Header({ activePage, onNavigate, stemCount, basketCount }: HeaderProps) {
-  const navItems: { id: AppPage; label: string; badge?: number; icon: typeof Flower2 }[] = [
-    { id: 'home', label: 'Shop', icon: Sparkles },
-    { id: 'library', label: 'Flower Library', badge: basketCount > 0 ? basketCount : undefined, icon: Heart },
-    { id: 'studio', label: 'Bouquet Studio', badge: stemCount > 0 ? stemCount : undefined, icon: Flower2 },
-    { id: 'message', label: 'Write Note', icon: PenTool },
+export function Header({ activePage, onNavigate, stemCount }: HeaderProps) {
+  const navItems: { id: AppPage; label: string }[] = [
+    { id: 'home', label: 'Shop' },
+    { id: 'library', label: 'Flower Library' },
+    { id: 'studio', label: 'Bouquet Studio' },
+    { id: 'message', label: 'Write Note' },
   ]
 
   return (
@@ -59,17 +59,6 @@ export function Header({ activePage, onNavigate, stemCount, basketCount }: Heade
                 }`}
               >
                 <span className="font-hand text-[15px] sm:text-[16.5px] leading-none">{item.label}</span>
-                {item.badge !== undefined && (
-                  <span
-                    className={`inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full text-[11px] font-sans font-bold ${
-                      isActive
-                        ? 'bg-[#5d6f52] text-[#fcf9f2]'
-                        : 'bg-[#d89ca2] text-[#fcf9f2]'
-                    }`}
-                  >
-                    {item.badge}
-                  </span>
-                )}
               </button>
             )
           })}

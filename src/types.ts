@@ -33,7 +33,6 @@ export interface FlowerDefinition {
   baseWidth: number
   /** Best paired with flower IDs */
   pairsWith: string[]
-  priceNote: string
   /** Seasonal note for botanical journal charm */
   season: string
 }

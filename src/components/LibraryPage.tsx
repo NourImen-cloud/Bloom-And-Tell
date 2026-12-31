@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { ArrowRight, Check, Flower2, Heart, Plus, Search, Sparkles, X } from 'lucide-react'
+import { ArrowRight, Check, Flower2, Heart, Plus, Search, X } from 'lucide-react'
 import { FLOWERS, MOOD_FILTERS } from '../data/flowers'
 import type { FlowerDefinition, MoodTag } from '../types'
 
@@ -58,10 +58,7 @@ export function LibraryPage({
             aria-hidden="true"
           />
 
-          <p className="font-hand text-[16px] tracking-widest uppercase text-[#84664e]">
-            botanical specimen archive · vol. iv
-          </p>
-          <h1 className="font-serif text-4xl sm:text-5xl font-semibold text-[#5c4636] mt-1">
+          <h1 className="font-serif text-4xl sm:text-5xl font-semibold text-[#5c4636]">
             The Flower Library
           </h1>
           <p className="font-script text-[26px] sm:text-[29px] text-[#7a5a47] mt-1 max-w-2xl mx-auto leading-snug">
@@ -160,7 +157,6 @@ export function LibraryPage({
                   <div>
                     <div className="flex items-center justify-between text-[13px] mb-1">
                       <span className="font-serif italic text-[#8a705b]">{flower.plateNumber}</span>
-                      <span className="font-hand text-[14px] text-[#9b8572] mr-8">{flower.priceNote}</span>
                     </div>
 
                     {/* Pressed flower image plate */}
@@ -192,7 +188,7 @@ export function LibraryPage({
                       </div>
 
                       <p className="font-hand text-[17px] text-[#a9636c] mt-0.5">
-                        ✦ {flower.tagline}
+                        {flower.tagline}
                       </p>
 
                       <p className="font-sans text-[13.5px] text-[#6d5645] leading-relaxed mt-1.5 line-clamp-2">
@@ -316,9 +312,6 @@ export function LibraryPage({
                   <span>
                     <strong className="font-serif text-[#5c4636]">Season:</strong> {activePlate.season}
                   </span>
-                  <span>
-                    <strong className="font-serif text-[#5c4636]">Note:</strong> {activePlate.priceNote}
-                  </span>
                 </div>
 
                 {/* Color swatches inside modal */}
@@ -355,7 +348,7 @@ export function LibraryPage({
                     }}
                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#5d6f52] hover:bg-[#4a5a40] text-[#fcf9f2] font-hand text-[18px] cursor-pointer paper-shadow-sm"
                   >
-                    <Sparkles className="w-4 h-4" />
+                    <Plus className="w-4 h-4" />
                     <span>Place in Bouquet Studio</span>
                   </button>
                   <button

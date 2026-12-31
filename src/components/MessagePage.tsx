@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, Sparkles } from 'lucide-react'
+import { ArrowLeft, ArrowRight } from 'lucide-react'
 import {
   CARD_DESIGNS,
   CARD_FONTS,
@@ -106,7 +106,7 @@ export function MessagePage({
                   type="text"
                   value={message.recipientName}
                   onChange={(e) => update({ recipientName: e.target.value })}
-                  placeholder="e.g. Clara"
+                  placeholder="e.g. Friend"
                   maxLength={40}
                   className="w-full px-3.5 py-2 rounded-lg bg-[#fcf9f2] border border-[#d2c3aa] text-[#5c4636] font-sans text-sm focus:outline-none focus:border-[#8fa181]"
                 />
@@ -121,7 +121,7 @@ export function MessagePage({
                   value={message.senderName}
                   onChange={(e) => update({ senderName: e.target.value })}
                   disabled={message.isAnonymous}
-                  placeholder="e.g. Sarah"
+                  placeholder="e.g. Nour"
                   maxLength={40}
                   className="w-full px-3.5 py-2 rounded-lg bg-[#fcf9f2] border border-[#d2c3aa] text-[#5c4636] font-sans text-sm focus:outline-none focus:border-[#8fa181] disabled:opacity-50"
                 />
@@ -186,7 +186,6 @@ export function MessagePage({
 
               <div className="mt-2 flex flex-wrap items-center gap-1.5">
                 <span className="font-hand text-[14px] text-[#8a705b] inline-flex items-center gap-1 mr-1">
-                  <Sparkles className="w-3.5 h-3.5 text-[#a9636c]" />
                   Ideas:
                 </span>
                 {MESSAGE_PROMPTS.map((p) => (

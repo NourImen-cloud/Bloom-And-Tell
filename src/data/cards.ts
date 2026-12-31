@@ -174,8 +174,8 @@ export const SAMPLE_GIFT_PAYLOAD = {
   wrapStyle: 'kraft' as WrapStyleId,
   ribbonStyle: 'pink-bow' as RibbonStyleId,
   message: {
-    recipientName: 'Clara',
-    senderName: 'Sarah',
+    recipientName: 'Friend',
+    senderName: 'Nour',
     isAnonymous: false,
     occasion: 'Happy Birthday',
     body: 'Happy birthday! Thank you for bringing so much sunshine into my life. I picked sunflowers for joy, dusty roses for affection, and daisies for our friendship.',

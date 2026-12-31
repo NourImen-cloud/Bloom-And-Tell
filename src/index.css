@@ -133,7 +133,6 @@
 
 /* Washi tape decorative strip */
 .washi-tape {
-  position: relative;
   opacity: 0.9;
   box-shadow: 0 1px 3px rgba(92, 70, 54, 0.14);
   clip-path: polygon(

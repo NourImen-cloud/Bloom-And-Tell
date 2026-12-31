@@ -31,7 +31,6 @@ export const FLOWERS: FlowerDefinition[] = [
     ],
     baseWidth: 158,
     pairsWith: ['eucalyptus', 'babysbreath', 'peony'],
-    priceNote: 'Stem · $4',
     season: 'Late Spring – Autumn',
   },
   {
@@ -53,7 +52,6 @@ export const FLOWERS: FlowerDefinition[] = [
     ],
     baseWidth: 168,
     pairsWith: ['daisy', 'chamomile', 'eucalyptus'],
-    priceNote: 'Stem · $5',
     season: 'Summer – Early Autumn',
   },
   {
@@ -76,7 +74,6 @@ export const FLOWERS: FlowerDefinition[] = [
     ],
     baseWidth: 126,
     pairsWith: ['peony', 'babysbreath', 'lavender'],
-    priceNote: 'Stem · $3',
     season: 'Early – Mid Spring',
   },
   {
@@ -98,7 +95,6 @@ export const FLOWERS: FlowerDefinition[] = [
     ],
     baseWidth: 132,
     pairsWith: ['sunflower', 'chamomile', 'lavender'],
-    priceNote: 'Stem · $2',
     season: 'Spring – Summer',
   },
   {
@@ -120,7 +116,6 @@ export const FLOWERS: FlowerDefinition[] = [
     ],
     baseWidth: 122,
     pairsWith: ['chamomile', 'rose', 'eucalyptus'],
-    priceNote: 'Sprig · $3',
     season: 'Mid Summer',
   },
   {
@@ -142,7 +137,6 @@ export const FLOWERS: FlowerDefinition[] = [
     ],
     baseWidth: 174,
     pairsWith: ['rose', 'hydrangea', 'eucalyptus'],
-    priceNote: 'Stem · $6',
     season: 'Late Spring',
   },
   {
@@ -165,7 +159,6 @@ export const FLOWERS: FlowerDefinition[] = [
     ],
     baseWidth: 178,
     pairsWith: ['peony', 'rose', 'babysbreath'],
-    priceNote: 'Stem · $5',
     season: 'Summer – Autumn',
   },
   {
@@ -186,7 +179,6 @@ export const FLOWERS: FlowerDefinition[] = [
     ],
     baseWidth: 145,
     pairsWith: ['lavender', 'daisy', 'sunflower'],
-    priceNote: 'Sprig · $2',
     season: 'Late Spring – Summer',
   },
   {
@@ -207,7 +199,6 @@ export const FLOWERS: FlowerDefinition[] = [
     ],
     baseWidth: 148,
     pairsWith: ['rose', 'peony', 'hydrangea'],
-    priceNote: 'Sprig · $2',
     season: 'Year-round',
   },
   {
@@ -228,7 +219,6 @@ export const FLOWERS: FlowerDefinition[] = [
     ],
     baseWidth: 152,
     pairsWith: ['rose', 'tulip', 'peony'],
-    priceNote: 'Sprig · $2',
     season: 'Year-round',
   },
 ]

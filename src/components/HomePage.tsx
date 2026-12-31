@@ -1,4 +1,4 @@
-import { ArrowRight, Flower2, Gift, Heart, MailOpen, PenTool, Sparkles } from 'lucide-react'
+import { ArrowRight, Flower2, Gift, Heart, PenTool } from 'lucide-react'
 import { MOOD_FILTERS } from '../data/flowers'
 import type { AppPage, MoodTag } from '../types'
 import { WaxSeal } from './WaxSeal'
@@ -6,14 +6,12 @@ import { WaxSeal } from './WaxSeal'
 interface HomePageProps {
   onNavigate: (page: AppPage) => void
   onSelectMood: (mood: MoodTag) => void
-  onOpenSampleGift: () => void
   onLoadStarter: (starterId: string) => void
 }
 
 export function HomePage({
   onNavigate,
   onSelectMood,
-  onOpenSampleGift,
   onLoadStarter,
 }: HomePageProps) {
   return (
@@ -27,32 +25,11 @@ export function HomePage({
         />
 
         <div className="relative mx-auto max-w-5xl">
-          {/* Handmade cream scrapbook card pinned onto the gingham tablecloth */}
+          {/* Handmade cream scrapbook card framed onto the gingham tablecloth */}
           <div className="relative bg-cream-paper deckled-edge paper-shadow-lg px-5 py-8 sm:px-10 sm:py-12">
-            {/* Washi tape strips holding the hero card onto the plaid */}
-            <div
-              className="washi-tape washi-tape-pink absolute -top-3 left-8 sm:left-14 w-24 h-6 -rotate-3"
-              aria-hidden="true"
-            />
-            <div
-              className="washi-tape washi-tape-blue absolute -top-3 right-8 sm:right-14 w-24 h-6 rotate-3"
-              aria-hidden="true"
-            />
-            <div
-              className="washi-tape washi-tape-sage absolute -bottom-3 left-1/2 -translate-x-1/2 w-28 h-5 -rotate-1"
-              aria-hidden="true"
-            />
-
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center">
               {/* Left Copy Column */}
               <div className="lg:col-span-6 text-center lg:text-left order-2 lg:order-1">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#e3e8dc] border border-[#bdc8b3] mb-4">
-                  <Sparkles className="w-3.5 h-3.5 text-[#5d6f52]" />
-                  <span className="font-hand text-[15px] text-[#4e6144] tracking-wide">
-                    welcome to our illustrated flower shop
-                  </span>
-                </div>
-
                 <h1 className="font-serif text-5xl sm:text-6xl font-semibold text-[#5c4636] leading-[0.98] tracking-tight">
                   Bloom <span className="italic font-normal text-[#a9636c]">&amp;</span> Tell
                 </h1>
@@ -68,36 +45,22 @@ export function HomePage({
                   someone you care about.
                 </p>
 
-                <div className="mt-7 flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-3">
+                <div className="mt-6 flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
                   <button
                     type="button"
                     onClick={() => onNavigate('studio')}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#5d6f52] hover:bg-[#4e5f44] text-[#fcf9f2] font-hand text-[20px] tracking-wide transition-all paper-shadow-sm cursor-pointer hover:-translate-y-0.5"
+                    className="inline-flex items-center justify-center gap-1.5 px-5 py-2 rounded-full bg-[#5d6f52] hover:bg-[#4e5f44] text-[#fcf9f2] font-hand text-[17px] whitespace-nowrap transition-colors paper-shadow-sm cursor-pointer"
                   >
-                    <Flower2 className="w-5 h-5" strokeWidth={1.7} />
-                    <span>Start Creating a Bouquet</span>
-                    <ArrowRight className="w-4 h-4" />
+                    <span>Create a Bouquet</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
                   </button>
 
                   <button
                     type="button"
                     onClick={() => onNavigate('library')}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-[#f3ead9] hover:bg-[#eadcc5] text-[#5c4636] border border-[#cdbfa7] font-hand text-[19px] transition-all cursor-pointer"
+                    className="inline-flex items-center justify-center gap-1.5 px-5 py-2 rounded-full bg-[#f3ead9] hover:bg-[#eadcc5] text-[#5c4636] border border-[#cdbfa7] font-hand text-[17px] whitespace-nowrap transition-colors cursor-pointer"
                   >
-                    <Heart className="w-4 h-4 text-[#a9636c]" />
-                    <span>Explore Flower Library</span>
-                  </button>
-                </div>
-
-                {/* Gentle teaser to preview the recipient's blooming link experience */}
-                <div className="mt-5 flex items-center justify-center lg:justify-start gap-2">
-                  <button
-                    type="button"
-                    onClick={onOpenSampleGift}
-                    className="inline-flex items-center gap-1.5 font-hand text-[16px] text-[#547182] hover:text-[#3d5766] underline underline-offset-4 decoration-[#9cb6c4] cursor-pointer"
-                  >
-                    <MailOpen className="w-4 h-4" />
-                    <span>Curious? Open a sample blooming gift from Sarah</span>
+                    <span>Flower Library</span>
                   </button>
                 </div>
               </div>
@@ -116,16 +79,6 @@ export function HomePage({
                     alt="Bloom & Tell illustrated vintage flower shop cottage with powder-blue striped awning and potted flowers"
                     className="relative z-10 w-full h-auto object-contain drop-shadow-[0_14px_24px_rgba(92,70,54,0.16)]"
                   />
-
-                  {/* Handwritten sticky note corner badge */}
-                  <div className="hidden sm:block absolute -left-2 bottom-7 z-20 -rotate-6 bg-[#fcf6e8] border border-[#d6c7b0] px-3 py-1.5 rounded-[2px] paper-shadow-sm">
-                    <p className="font-hand text-[15px] text-[#5c4636] leading-tight">
-                      10 watercolor stems
-                    </p>
-                    <p className="font-hand text-[13px] text-[#8f6c58] leading-tight">
-                      + custom petal colors!
-                    </p>
-                  </div>
 
                   {/* Wax seal stamp bottom right */}
                   <div className="absolute right-2 bottom-4 z-20 rotate-12">
@@ -157,7 +110,6 @@ export function HomePage({
                 title: 'Pick by Meaning',
                 desc: 'Browse our vintage botanical journal. Gather sunflowers for joy, lavender for peace, or dusty roses for affection.',
                 icon: Heart,
-                tape: 'washi-tape-sage -rotate-2',
                 tint: 'bg-[#f4f7f1]',
                 action: () => onNavigate('library'),
                 cta: 'Open journal',
@@ -167,7 +119,6 @@ export function HomePage({
                 title: 'Arrange Your Bouquet',
                 desc: 'Step onto the cream studio table to freely drag, rotate, resize, and recolor each watercolor stem inside a paper wrap.',
                 icon: Flower2,
-                tape: 'washi-tape-pink rotate-1',
                 tint: 'bg-[#fcf5f5]',
                 action: () => onNavigate('studio'),
                 cta: 'Enter studio',
@@ -177,7 +128,6 @@ export function HomePage({
                 title: 'Seal & Share a Link',
                 desc: 'Write a handwritten card, choose a wax seal, and send a unique link that gradually blooms open when they tap it.',
                 icon: Gift,
-                tape: 'washi-tape-blue -rotate-1',
                 tint: 'bg-[#f3f7fa]',
                 action: () => onNavigate('message'),
                 cta: 'Write a note',
@@ -185,12 +135,8 @@ export function HomePage({
             ].map((step) => (
               <div
                 key={step.num}
-                className={`relative ${step.tint} deckled-edge paper-shadow-sm p-6 pt-8 flex flex-col justify-between transition-transform hover:-translate-y-1`}
+                className={`relative ${step.tint} deckled-edge paper-shadow-sm p-6 flex flex-col justify-between transition-transform hover:-translate-y-1`}
               >
-                <div
-                  className={`washi-tape ${step.tape} absolute -top-2.5 left-1/2 -translate-x-1/2 w-20 h-5`}
-                  aria-hidden="true"
-                />
                 <div>
                   <div className="flex items-center justify-between mb-3">
                     <span className="font-hand text-[19px] text-[#9b8572]">step {step.num}</span>

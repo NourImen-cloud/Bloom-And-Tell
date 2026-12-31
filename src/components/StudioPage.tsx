@@ -9,7 +9,6 @@ import {
   Layers,
   Redo2,
   RotateCw,
-  Sparkles,
   Trash2,
   Undo2,
   Wand2,
@@ -591,9 +590,8 @@ export function StudioPage({
 
                 {/* Starter inspirations at bottom of tray */}
                 <div className="mt-4 pt-3.5 border-t border-[#e4d7c2]">
-                  <p className="font-hand text-[14px] text-[#84664e] mb-2 flex items-center gap-1">
-                    <Sparkles className="w-3.5 h-3.5 text-[#a9636c]" />
-                    <span>Need a head start? Try a starter bundle:</span>
+                  <p className="font-hand text-[14px] text-[#84664e] mb-2">
+                    Need a head start? Try a starter bundle:
                   </p>
                   <div className="flex flex-wrap gap-1.5">
                     {STARTER_BOUQUETS.map((p) => (
